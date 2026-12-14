@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# No admin, API or private paths exist: this is a static one-page site.
